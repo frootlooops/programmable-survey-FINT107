@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="test.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card">
+        <div id="step-1" class="step">
+            <img id="main-img-1" src="c:\Users\John Evven\Desktop\1- Valentine day\3.PNG" alt="Please be my valentine">
+            <h1>Will you be my Valentine?</h1>
+            <div class="btn-group">
+                <button id="yes-btn-1" onclick="goToStep2()">Yes</button>
+                <button id="no-btn-1" onclick="handleNo(1)">No</button>
+            </div>
+        </div>
+
+        <!-- STEP 2: The Fitterkarma Ask (Hidden by default) -->
+        <div id="step-2" class="step hidden">
+            <img id="main-img-2" src="c:\Users\John Evven\Desktop\1- Valentine day\2.PNG" alt="Fitterkarma watch party">
+            <h1>Wanna watch Fitterkarma with me on that day?</h1>
+            <div class="btn-group">
+                <button id="yes-btn-2" onclick="finishCelebration()">Yes</button>
+                <button id="no-btn-2" onclick="handleNo(2)">No</button>
+            </div>
+        </div>
+
+        <!-- STEP 3: The Celebration (Hidden by default) -->
+        <div id="step-3" class="step hidden">
+            <img id="main-img-3" src="c:\Users\John Evven\Desktop\1- Valentine day\1.jpg" alt="Celebration">
+            <h1>Yay! It's a date! 💜</h1>
+        </div>
+
+    </div>
+
+    <script src="reject.js"></script>
+</body>
+</html>
